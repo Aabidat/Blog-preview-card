@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #f5d04e;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.card-container {
+  position: relative;
+  max-width: 380px;
+  height: 500px;
+  border: 1px solid;
+  box-shadow: 8px 8px 0px black;
+  border-radius: 30px;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  padding-left: 23px;
+}
+.main-info {
+  margin-top: 20px;
+}
+
+.pic img{
+  display: block;
+  margin-top: 20px;
+  margin-left: 5px;
+  width: 330px;
+  height: 180px;
+  border: 1px solid;
+  border-radius: 20px;
+}
+.learn {
+  display: flex;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  border: none;
+  padding: 5px;
+  width: 100px;
+  justify-content: center;
+  background-color: #f5d04e;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.courses {
+  display: flex;
+  margin-top: 20px;
+  margin-bottom: 15px;
+  font-size: 25px;
+}
+
+.base p {
+  display: flex;
+  margin-top: 25px;
+}
+
+.author-info {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+.avatar {
+  width: 30px;
+  height: 30px;
+  border: 1px solid;
+  border-radius: 50%;
+}
+
+.author {
+  font-size: 14px;
+  font-weight: bold;
+}
