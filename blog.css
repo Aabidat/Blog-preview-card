@@ -3,14 +3,16 @@
   padding: 0;
   box-sizing: border-box;
 }
+/* Body layout */
 body {
   background-color: #f5d04e;
   display: flex;
   justify-content: center;
   min-height: 100vh;
   align-items: center;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "figtree", sans-serif;
 }
+/* Card container */
 .card-container {
   position: relative;
   max-width: 380px;
@@ -23,19 +25,20 @@ body {
   flex-direction: column;
   padding-left: 23px;
 }
+/* Header */
 .main-info {
   margin-top: 20px;
 }
-
-.pic img{
+/* Thumbnail */
+.pic img {
   display: block;
   margin-top: 20px;
   margin-left: 5px;
   width: 330px;
   height: 180px;
-  border: 1px solid;
   border-radius: 20px;
 }
+/* Category badge */
 .learn {
   display: flex;
   margin-top: 10px;
@@ -47,6 +50,7 @@ body {
   background-color: #f5d04e;
   border-radius: 5px;
   font-weight: bold;
+  transition: 0.3s;
 }
 
 .courses {
@@ -55,27 +59,103 @@ body {
   margin-bottom: 15px;
   font-size: 25px;
 }
-
+/* Footer */
 .base p {
   display: flex;
   margin-top: 25px;
 }
-
+/* Author infomation */
 .author-info {
   display: flex;
   align-items: center;
   margin-top: 20px;
   gap: 10px;
 }
-
+/* avatar */
 .avatar {
   width: 30px;
   height: 30px;
   border: 1px solid;
   border-radius: 50%;
+  transition: 0.2s;
 }
 
 .author {
   font-size: 14px;
   font-weight: bold;
+}
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.card-container {
+  animation: fadeIn 0.9s ease forwards;
+}
+
+@keyframes falldown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.pic {
+  opacity: 0;
+  animation: falldown 0.5s ease forwards;
+  animation-delay: 0.2s;
+}
+.main-info {
+  opacity: 0;
+  animation: falldown 0.5s ease forwards;
+  animation-delay: 0.4s;
+}
+.base {
+  opacity: 0;
+  animation: falldown 0.5s ease forwards;
+  animation-delay: 0.6s;
+}
+/* Hover effects */
+.learn:hover {
+  background-color: black;
+  color: white;
+  transform: scale(1.1);
+}
+
+.courses:hover,
+.author:hover {
+  color: #f5d04e;
+}
+
+.avatar:hover {
+  transform: scale(1.1);
+}
+/* Media queries */
+@media (max-width: 480px) {
+  .card-container {
+    width: 60%;
+    max-width: 380px;
+    padding-left: 10px;
+  }
+
+  .pic img {
+    height: 140px;
+    width: 228px;
+    margin-top: 10px;
+  }
+
+
+  .main-info, .base{
+    padding: 0 10px;
+  }
+
 }
